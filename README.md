@@ -95,7 +95,7 @@ A production-ready React Native mobile application for browsing and purchasing S
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Vanshika-RJIT/StarshipStore
    cd StarshipStore
    ```
 
@@ -265,12 +265,6 @@ creditsToAED("3500000") // Returns "350.00"
 - Persists across screen navigation
 
 ### Responsive Design System
-
-**Breakpoints:**
-- **Small Phones:** < 360px width
-- **Regular Phones:** 360px - 600px
-- **Tablets:** >= 600px (using min(width, height))
-- **Landscape:** width > height
 
 **Design Tokens:**
 ```typescript
