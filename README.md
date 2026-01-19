@@ -174,7 +174,6 @@ StarshipStore/
 │   │   └── swapi.ts              # SWAPI.tech integration with caching
 │   ├── components/
 │   │   ├── CartIndicator.tsx     # Floating cart button (memoized)
-│   │   ├── ErrorDisplay.tsx      # Error state component
 │   │   └── StarShipCard.tsx      # Starship card (memoized, responsive)
 │   ├── context/
 │   │   └── cartContext.tsx       # Cart state (Context + useReducer)
