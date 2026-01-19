@@ -1,0 +1,67 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start React Native Metro",
+      "type": "shell",
+      "command": "npm",
+      "args": ["start"],
+      "isBackground": true,
+      "problemMatcher": {
+        "pattern": {
+          "regexp": "^.*$",
+          "file": 1,
+          "location": 2,
+          "message": 3
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^.*Metro bundler ready.*",
+          "endsPattern": "^.*ERROR.*"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Run Android",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "android"],
+      "dependsOn": "Start React Native Metro",
+      "group": {
+        "kind": "test"
+      }
+    },
+    {
+      "label": "Run iOS",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "ios"],
+      "dependsOn": "Start React Native Metro",
+      "group": {
+        "kind": "test"
+      }
+    },
+    {
+      "label": "Lint Code",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "lint"],
+      "group": {
+        "kind": "test"
+      }
+    },
+    {
+      "label": "Run Tests",
+      "type": "shell",
+      "command": "npm",
+      "args": ["test"],
+      "group": {
+        "kind": "test"
+      }
+    }
+  ]
+}
